@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">StockManager</string>
+    <string name="app_description">Cette application permet de suivre vos produits et leur stock en temps réel.</string>
+    <string name="app_search_field">Rechercher ici...</string>
+
+    <!-- Menu -->
+    <string name="action_sync">Synchroniser</string>
+    <string name="action_low_stock">Stock faible</string>
+    <string name="action_edit">Modifier</string>
+    <string name="action_stock">Gérer le stock</string>
+
+    <!-- Messages -->
+    <string name="no_products_found">Aucun produit trouvé</string>
+    <string name="product_saved">Produit sauvegardé avec succès</string>
+    <string name="product_updated">Produit mis à jour avec succès</string>
+    <string name="stock_updated">Stock mis à jour avec succès</string>
+    <string name="error_saving">Erreur lors de la sauvegarde</string>
+    <string name="insufficient_stock">Stock insuffisant</string>
+    <string name="sync_in_progress">Synchronisation en cours...</string>
+
+    <!-- Formulaires -->
+    <string name="name_required">Nom requis</string>
+    <string name="category_required">Catégorie requise</string>
+    <string name="quantity_required">Quantité requise</string>
+    <string name="price_required">Prix requis</string>
+    <string name="invalid_quantity">Quantité invalide</string>
+    <string name="invalid_price">Prix invalide</string>
+
+    <!-- Permissions -->
+    <string name="camera_permission_denied">Permission caméra refusée</string>
+</resources>
